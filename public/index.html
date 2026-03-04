@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Olivier Diallo — Photography</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <button class="burger" id="burgerBtn" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <a href="#" class="logo">Olivier Diallo</a>
+      <div class="header-right">
+        <button class="theme-toggle" id="themeToggle" aria-label="Switch to light mode">
+          <!-- Moon — visible in dark mode -->
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+               aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <!-- Sun — visible in light mode -->
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+               aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- FULL-SCREEN MENU OVERLAY -->
+  <div class="menu-overlay" id="menuOverlay" role="dialog" aria-modal="true" aria-label="Navigation">
+    <nav class="menu-nav">
+      <span class="menu-eyebrow">Galleries</span>
+      <a href="#iceland"   class="menu-link"><em>01</em>Iceland</a>
+      <a href="#japan"     class="menu-link"><em>02</em>Japan</a>
+      <a href="#patagonia" class="menu-link"><em>03</em>Patagonia</a>
+      <a href="#newyork"   class="menu-link"><em>04</em>New York</a>
+      <a href="#morocco"   class="menu-link"><em>05</em>Morocco</a>
+    </nav>
+    <a href="https://instagram.com" class="menu-instagram" target="_blank" rel="noopener">
+      Instagram&nbsp;↗
+    </a>
+  </div>
+
+  <!-- HERO — horizontal photo marquee -->
+  <section class="hero">
+
+    <div class="hero-marquee" aria-hidden="true">
+      <div class="marquee-track" id="marqueeTrack">
+
+        <!-- Set A -->
+        <div class="marquee-item">
+          <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=1400&q=80" alt="" />
+        </div>
+        <div class="marquee-item">
+          <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=1400&q=80" alt="" />
+        </div>
+        <div class="marquee-item">
+          <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=1400&q=80" alt="" />
+        </div>
+        <div class="marquee-item">
+          <img src="https://images.unsplash.com/photo-1499092346589-b9b6be3e94b2?w=1400&q=80" alt="" />
+        </div>
+        <div class="marquee-item">
+          <img src="https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=1400&q=80" alt="" />
+        </div>
+        <div class="marquee-item">
+          <img src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=1400&q=80" alt="" />
+        </div>
+        <div class="marquee-item">
+          <img src="https://images.unsplash.com/photo-1533929736458-ca588d08c8be?w=1400&q=80" alt="" />
+        </div>
+        <div class="marquee-item">
+          <img src="https://images.unsplash.com/photo-1476231682828-37e571bc172f?w=1400&q=80" alt="" />
+        </div>
+
+        <!-- Set B — duplicate for seamless loop -->
+        <div class="marquee-item" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=1400&q=80" alt="" />
+        </div>
+        <div class="marquee-item" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=1400&q=80" alt="" />
+        </div>
+        <div class="marquee-item" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=1400&q=80" alt="" />
+        </div>
+        <div class="marquee-item" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1499092346589-b9b6be3e94b2?w=1400&q=80" alt="" />
+        </div>
+        <div class="marquee-item" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=1400&q=80" alt="" />
+        </div>
+        <div class="marquee-item" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=1400&q=80" alt="" />
+        </div>
+        <div class="marquee-item" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1533929736458-ca588d08c8be?w=1400&q=80" alt="" />
+        </div>
+        <div class="marquee-item" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1476231682828-37e571bc172f?w=1400&q=80" alt="" />
+        </div>
+
+      </div>
+    </div>
+
+    <!-- gradient veil -->
+    <div class="hero-overlay"></div>
+
+    <!-- bottom text -->
+    <div class="hero-content">
+      <p class="hero-tagline">A collection of moments from around the world.</p>
+    </div>
+    <div class="hero-scroll">scroll</div>
+
+  </section>
+
+  <!-- GALLERIES -->
+  <main class="galleries">
+
+    <!-- ICELAND -->
+    <section class="gallery-section" id="iceland">
+      <div class="gallery-header">
+        <span class="trip-number">01</span>
+        <div>
+          <h2 class="trip-title">Iceland</h2>
+          <p class="trip-meta">Summer 2024 &mdash; 14 photos</p>
+        </div>
+      </div>
+      <div class="photo-grid">
+        <div class="photo-item tall" data-src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=1200&q=80" data-caption="Northern Lights, Reykjavik">
+          <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=800&q=80" alt="Northern Lights" loading="lazy" />
+          <div class="photo-overlay"><span>+</span></div>
+        </div>
+        <div class="photo-item" data-src="https://images.unsplash.com/photo-1476610182048-b716b8518aae?w=1200&q=80" data-caption="Glacier Lagoon, Jökulsárlón">
+          <img src="https://images.unsplash.com/photo-1476610182048-b716b8518aae?w=800&q=80" alt="Glacier Lagoon" loading="lazy" />
+          <div class="photo-overlay"><span>+</span></div>
+        </div>
+        <div class="photo-item" data-src="https://images.unsplash.com/photo-1476231682828-37e571bc172f?w=1200&q=80" data-caption="Skógafoss Waterfall">
+          <img src="https://images.unsplash.com/photo-1476231682828-37e571bc172f?w=800&q=80" alt="Skógafoss" loading="lazy" />
+          <div class="photo-overlay"><span>+</span></div>
+        </div>
+        <div class="photo-item wide" data-src="https://images.unsplash.com/photo-1504893524553-b855bce32c67?w=1200&q=80" data-caption="Lava Fields, South Iceland">
+          <img src="https://images.unsplash.com/photo-1504893524553-b855bce32c67?w=800&q=80" alt="Lava Fields" loading="lazy" />
+          <div class="photo-overlay"><span>+</span></div>
+        </div>
+        <div class="photo-item" data-src="https://images.unsplash.com/photo-1490682143684-14369e18dce8?w=1200&q=80" data-caption="Seljalandsfoss at Dusk">
+          <img src="https://images.unsplash.com/photo-1490682143684-14369e18dce8?w=800&q=80" alt="Seljalandsfoss" loading="lazy" />
+          <div class="photo-overlay"><span>+</span></div>
+        </div>
+        <div class="photo-item" data-src="https://images.unsplash.com/photo-1568515387631-8b650bbcdb90?w=1200&q=80" data-caption="Black Sand Beach, Vík">
+          <img src="https://images.unsplash.com/photo-1568515387631-8b650bbcdb90?w=800&q=80" alt="Black Sand Beach" loading="lazy" />
+          <div class="photo-overlay"><span>+</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JAPAN -->
+    <section class="gallery-section" id="japan">
+      <div class="gallery-header">
+        <span class="trip-number">02</span>
+        <div>
+          <h2 class="trip-title">Japan</h2>
+          <p class="trip-meta">Spring 2023 &mdash; 22 photos</p>
+        </div>
+      </div>
+      <div class="photo-grid">
+        <div class="photo-item" data-src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=1200&q=80" data-caption="Cherry Blossoms, Ueno Park">
+          <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=800&q=80" alt="Cherry Blossoms" loading="lazy" />
+          <div class="photo-overlay"><span>+</span></div>
+        </div>
+        <div class="photo-item tall" data-src="https://images.unsplash.com/photo-1551641506-ee5bf4cb45f1?w=1200&q=80" data-caption="Fushimi Inari Shrine, Kyoto">
+          <img src="https://images.unsplash.com/photo-1551641506-ee5bf4cb45f1?w=800&q=80" alt="Fushimi Inari" loading="lazy" />
+          <div class="photo-overlay"><span>+</span></div>
+        </div>
+        <div class="photo-item" data-src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=1200&q=80" data-caption="Mount Fuji at Dawn">
+          <img src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=800&q=80" alt="Mount Fuji" loading="lazy" />
+          <div class="photo-overlay"><span>+</span></div>
+        </div>
+        <div class="photo-item wide" data-src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=1200&q=80" data-caption="Shibuya Crossing, Tokyo">
+          <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&q=80" alt="Shibuya" loading="lazy" />
+          <div class="photo-overlay"><span>+</span></div>
+        </div>
+        <div class="photo-item" data-src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=1200&q=80" data-caption="Arashiyama Bamboo Grove">
+          <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800&q=80" alt="Bamboo Grove" loading="lazy" />
+          <div class="photo-overlay"><span>+</span></div>
+        </div>
+        <div class="photo-item" data-src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1200&q=80" data-caption="Neon Lights, Shinjuku">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80" alt="Shinjuku" loading="lazy" />
+          <div class="photo-overlay"><span>+</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PATAGONIA -->
+    <section class="gallery-section" id="patagonia">
+      <div class="gallery-header">
+        <span class="trip-number">03</span>
+        <div>
+          <h2 class="trip-title">Patagonia</h2>
+          <p class="trip-meta">Autumn 2023 &mdash; 18 photos</p>
+        </div>
+      </div>
+      <div class="photo-grid">
+        <div class="photo-item wide tall" data-src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=1200&q=80" data-caption="Torres del Paine">
+          <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800&q=80" alt="Torres del Paine" loading="lazy" />
+          <div class="photo-overlay"><span>+</span></div>
+        </div>
+        <div class="photo-item" data-src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&q=80" data-caption="Andean Peaks">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80" alt="Andean Peaks" loading="lazy" />
+          <div class="photo-overlay"><span>+</span></div>
+        </div>
+        <div class="photo-item" data-src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1200&q=80" data-caption="Starry Night, W Trek">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=800&q=80" alt="Starry Night" loading="lazy" />
+          <div class="photo-overlay"><span>+</span></div>
+        </div>
+        <div class="photo-item" data-src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&q=80" data-caption="Morning Mist, Lake Grey">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800&q=80" alt="Lake Grey" loading="lazy" />
+          <div class="photo-overlay"><span>+</span></div>
+        </div>
+        <div class="photo-item tall" data-src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&q=80" data-caption="Glacier Perito Moreno">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80" alt="Perito Moreno" loading="lazy" />
+          <div class="photo-overlay"><span>+</span></div>
+        </div>
+        <div class="photo-item" data-src="https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?w=1200&q=80" data-caption="Autumn Colors, Valle del Francés">
+          <img src="https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?w=800&q=80" alt="Autumn Colors" loading="lazy" />
+          <div class="photo-overlay"><span>+</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEW YORK -->
+    <section class="gallery-section" id="newyork">
+      <div class="gallery-header">
+        <span class="trip-number">04</span>
+        <div>
+          <h2 class="trip-title">New York</h2>
+          <p class="trip-meta">Winter 2024 &mdash; 16 photos</p>
+        </div>
+      </div>
+      <div class="photo-grid">
+        <div class="photo-item" data-src="https://images.unsplash.com/photo-1485871981521-5b1fd3805eee?w=1200&q=80" data-caption="Times Square at Night">
+          <img src="https://images.unsplash.com/photo-1485871981521-5b1fd3805eee?w=800&q=80" alt="Times Square" loading="lazy" />
+          <div class="photo-overlay"><span>+</span></div>
+        </div>
+        <div class="photo-item" data-src="https://images.unsplash.com/photo-1534430480872-3498386e7856?w=1200&q=80" data-caption="Brooklyn Bridge">
+          <img src="https://images.unsplash.com/photo-1534430480872-3498386e7856?w=800&q=80" alt="Brooklyn Bridge" loading="lazy" />
+          <div class="photo-overlay"><span>+</span></div>
+        </div>
+        <div class="photo-item wide" data-src="https://images.unsplash.com/photo-1499092346589-b9b6be3e94b2?w=1200&q=80" data-caption="Manhattan Skyline at Dusk">
+          <img src="https://images.unsplash.com/photo-1499092346589-b9b6be3e94b2?w=800&q=80" alt="Manhattan Skyline" loading="lazy" />
+          <div class="photo-overlay"><span>+</span></div>
+        </div>
+        <div class="photo-item tall" data-src="https://images.unsplash.com/photo-1522083165195-3424ed129620?w=1200&q=80" data-caption="Central Park in Snow">
+          <img src="https://images.unsplash.com/photo-1522083165195-3424ed129620?w=800&q=80" alt="Central Park" loading="lazy" />
+          <div class="photo-overlay"><span>+</span></div>
+        </div>
+        <div class="photo-item" data-src="https://images.unsplash.com/photo-1541336032412-2048a678540d?w=1200&q=80" data-caption="Subway, Lower Manhattan">
+          <img src="https://images.unsplash.com/photo-1541336032412-2048a678540d?w=800&q=80" alt="Subway" loading="lazy" />
+          <div class="photo-overlay"><span>+</span></div>
+        </div>
+        <div class="photo-item" data-src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=1200&q=80" data-caption="High Line at Sunset">
+          <img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=800&q=80" alt="High Line" loading="lazy" />
+          <div class="photo-overlay"><span>+</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MOROCCO -->
+    <section class="gallery-section" id="morocco">
+      <div class="gallery-header">
+        <span class="trip-number">05</span>
+        <div>
+          <h2 class="trip-title">Morocco</h2>
+          <p class="trip-meta">Spring 2022 &mdash; 19 photos</p>
+        </div>
+      </div>
+      <div class="photo-grid">
+        <div class="photo-item tall" data-src="https://images.unsplash.com/photo-1539020140153-e479b8c22e70?w=1200&q=80" data-caption="Medina of Marrakech">
+          <img src="https://images.unsplash.com/photo-1539020140153-e479b8c22e70?w=800&q=80" alt="Marrakech" loading="lazy" />
+          <div class="photo-overlay"><span>+</span></div>
+        </div>
+        <div class="photo-item" data-src="https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=1200&q=80" data-caption="Sahara Dunes, Merzouga">
+          <img src="https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=800&q=80" alt="Sahara" loading="lazy" />
+          <div class="photo-overlay"><span>+</span></div>
+        </div>
+        <div class="photo-item" data-src="https://images.unsplash.com/photo-1533929736458-ca588d08c8be?w=1200&q=80" data-caption="Blue City, Chefchaouen">
+          <img src="https://images.unsplash.com/photo-1533929736458-ca588d08c8be?w=800&q=80" alt="Chefchaouen" loading="lazy" />
+          <div class="photo-overlay"><span>+</span></div>
+        </div>
+        <div class="photo-item wide" data-src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1200&q=80" data-caption="Riad Courtyard, Fès">
+          <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800&q=80" alt="Riad" loading="lazy" />
+          <div class="photo-overlay"><span>+</span></div>
+        </div>
+        <div class="photo-item" data-src="https://images.unsplash.com/photo-1570168007204-dfb528c6958f?w=1200&q=80" data-caption="Spice Market, Marrakech">
+          <img src="https://images.unsplash.com/photo-1570168007204-dfb528c6958f?w=800&q=80" alt="Spice Market" loading="lazy" />
+          <div class="photo-overlay"><span>+</span></div>
+        </div>
+        <div class="photo-item" data-src="https://images.unsplash.com/photo-1548013146-72479768bada?w=1200&q=80" data-caption="Atlas Mountains at Sunrise">
+          <img src="https://images.unsplash.com/photo-1548013146-72479768bada?w=800&q=80" alt="Atlas Mountains" loading="lazy" />
+          <div class="photo-overlay"><span>+</span></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>© 2026 Olivier Diallo &mdash; All rights reserved.</p>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous">&#8592;</button>
+    <button class="lightbox-next" id="lightboxNext" aria-label="Next">&#8594;</button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="" />
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
